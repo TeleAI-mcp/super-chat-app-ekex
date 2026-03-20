@@ -1,2 +1,3 @@
-# super-chat-app-ekex
-Repository to test GitHub automation for issue management
+# Super Chat App Ekex
+
+A repository to test GitHub automation for issue management.
